@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyPulse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav>
+          <div class="navigationBar">
+            <div class="logo">
+
+                <img id="logoimg" src="logo.jpg" alt="logo img">
+                <h1 id="logotext">SkyPulse</h1>
+
+            </div>
+
+            <div class="navlink">
+
+                <a href="#home">HOME</a>
+                <a href="#searchbar">FORCAST</a>
+                <a href="#contact">SUPPORT</a>
+            </div>
+
+            <div class="hambergerButton">
+
+                    <a href="#">☰</a>
+             </div>
+
+         </div>
+        </nav>
+
+        <div class="home" id="home">
+
+            <div class="homeinfo">
+
+                <h1>Know the Sky... Plan Your Day....</h1>
+
+                <p id="homepara">
+               Stay ahead of the weather with real-time conditions, accurate forecasts, and everything you need to know about the day ahead. From sunny mornings to unexpected showers, get a quick, clear view of what's happening outside—anytime, anywhere.
+                </p>
+
+                <button id="homebutton">
+                 <a href="#searchbar">LETS GET STARTED</a>
+             </button>
+
+            </div>
+
+        </div>
+
+        <div class="searchbar" id="searchbar">
+
+            <h1 id="searchhead">What's the Sky Saying?</h1>
+            <div class="searchcontent">
+
+             <div class="serachtext">
+
+              <label for="seachfield"></label>
+              <input id="seachfield" type="text" placeholder="Enter the name of the city">
+
+             </div>
+
+             <div class="searchbutton">
+
+             <button id="searchbutton">SEARCH</button>
+             </div>
+
+            </div>
+
+        </div>
+
+        <div class="currentcontainer">
+
+            <div class="current">
+
+         <div class="currentinitial">
+
+            <div class="location" id="location">
+                Kolkata
+             </div>
+
+          <div class="dateandtime">
+            <div class="date" id="currdatediv">
+                <span id="currdate">23</span>-
+                <span id="currmonth">8</span>-
+                <span id="curryear">26</span>
+            </div>
+
+            <div class="day" id="currday">
+                Monday
+             </div>
+          </div>
+
+            
+
+         </div>
+
+    <div id="currentimg" class="currentimg">
+
+
+        <div id="currinput" class="currinput">
+            partly cloudy
+        </div>
+
+        <div class="temp">
+
+            <div class="abstemp">
+
+                <div class="abstempvalue">
+
+                    <div class="abstempvaluedata" id="abstempvaluedata">45</div>
+
+                    <div class="abstempvalueunit" id="abstempvalueunit">*C</div>
+                    
+                </div>
+
+            </div>
+
+            <div class="apptemp">
+
+                <div class="apptempdata">
+                    Feels like 
+                </div>
+
+                <div class="apptempvalue">
+                    <div class="apptempvaluedata" id="apptempvaluedata">23</div>
+
+                    <div class="apptempvalueunit" id="apptempvalueunit">*C</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="currentparameters">
+
+        <div class="windspeed">
+            <div class="windspeeddata">
+                windspeed
+            </div>
+
+            <div class="windspeedvalue">
+                
+                <div class="windspeedvaluedata" id="windspeedvaluedata">23</div>
+
+                    <div class="windspeedvalueunit" id="windspeedvalueunit">*C </div>
+
+
+            </div>
+        </div>
+
+
+        <div class="humidity">
+            <div class="humiditydata">
+                humidity
+            </div>
+
+            <div class="humidityvalue">
+                
+
+                <div class="humidityvaluedata" id="humidityvaluedata">23</div>
+
+                    <div class="humidityvalueunit" id="humidityvalueunit">*C </div>
+
+
+            </div>
+        </div>
+
+
+        <div class="precitation">
+            <div class="precitationdata">
+                precitation
+            </div>
+
+            <div class="precitationvalue">
+                
+
+                <div class="precitationvaluedata" id="precitationvaluedata">23</div>
+
+                    <div class="precitationvalueunit" id="precitationvalueunit">*C </div>
+
+
+            </div>
+        </div>
+
+
+        <div class="visibility">
+            <div class="visibilitydata">
+                visibility
+            </div>
+
+            <div class="visibilityvalue">
+                
+
+                <div class="visibilityvaluedata" id="visibilityvaluedata">23</div>
+
+                    <div class="visibilityvalueunit" id="visibilityvalueunit">*C </div>
+
+            </div>
+        </div>
+
+
+        <div class="winddirectiion">
+            <div class="winddirectiiondata">
+                winddirectiion
+            </div>
+
+            <div class="winddirectiionvalue">
+                
+                <div class="winddirectiionvaluedata" id="winddirectiionvaluedata">23</div>
+
+                    <div class="winddirectiionvalueunit" id="winddirectiionvalueunit">*C </div>
+
+            </div>
+        </div>
+
+
+        <div class="cloudform">
+            <div class="cloudformdata">
+                cloudform
+            </div>
+
+            <div class="cloudformvalue">
+                
+                <div class="cloudformvaluedata" id="cloudformvaluedata">23</div>
+
+                    <div class="cloudformvalueunit" id="cloudformvalueunit">*C </div>
+
+            </div>
+        </div>
+
+    </div>
+
+   </div>
+
+        </div>
+
+
+        <div class="pastcontainer">
+
+           
+         <div class="past">
+
+          <div class="pasthead">
+          <p>plan ahead with</p>
+         <h2>6 DAYS FORCAST</h2>
+         </div>
+
+    <div class="pastinfocontainer">
+
+        <div class="pastinfo">
+
+            <div class="pastdate">
+                <div class="pastday" id="pastday1">
+                    Monday
+                </div>
+                <div class="pasttime" id="pasttime1">
+                 <!-- <span id="pastdate1">23</span>-
+                <span id="pastmonth1">8</span>-
+                <span id="pastyear1">26</span> -->
+                23-5-26
+                </div>
+            </div>
+
+            <div class="pastpara">
+                <div class="pasttemp">
+
+                    <div class="pastcurrtemp">
+                        <div class="pastcurrtempvalue" id="pastcurrtempvalue1">
+                            23
+                        </div>
+
+                        <div class="pastcurrtempunit" id="pastcurrtempunit1">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="pastapptemp">
+
+                        <div class="pastapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="pastapptempinfo">
+
+                            <div class="pastapptempvalue" id="pastapptempvalue1">
+                            66
+                          </div>
+
+                         <div      class="pastapptempunit" id="pastapptempunit1">
+                            *c
+                         </div>
+
+
+                        </div>
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    <div class="pastwindspeed">
+
+                        <div class="pastwindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pastwindspeedinfo">
+                            <div class="pastwindspeedvalue" id="pastwindspeedvalue1">
+                                23
+                            </div>
+
+                            <div class="pastwindspeedunit" id="pastwindspeedunit1">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="pastpreppro">
+
+                        <div class="pastpreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="pastprepproinfo">
+                            <div class="pastprepprovalue" id="pastprepprovalue1">
+                                23
+                            </div>
+
+                            <div class="pastprepprounit" id="pastprepprounit1">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="pastinfo">
+
+            <div class="pastdate">
+                <div class="pastday" id="pastday2">
+                    Tuesday
+                </div>
+                <div class="pasttime" id="pasttime2">
+                    22-6-26
+                </div>
+            </div>
+
+            <div class="pastpara">
+                <div class="pasttemp">
+
+                    <div class="pastcurrtemp">
+                        <div class="pastcurrtempvalue" id="pastcurrtempvalue2">
+                            23
+                        </div>
+
+                        <div class="pastcurrtempunit" id="pastcurrtempunit2">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="pastapptemp">
+
+                        <div class="pastapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="pastapptempinfo">
+
+                            <div class="pastapptempvalue" id="pastapptempvalue2">
+                            66
+                          </div>
+
+                         <div class="pastapptempunit" id="pastapptempunit2">
+                            *c
+                         </div>
+
+
+                        </div>
+                        
+                         
+
+                    </div>
+                    </div>
+
+                    <div class="pastwindspeed">
+
+                        <div class="pastwindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pastwindspeedinfo">
+                            <div class="pastwindspeedvalue" id="pastwindspeedvalue2">
+                                23
+                            </div>
+
+                            <div class="pastwindspeedunit" id="pastwindspeedunit2">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="pastpreppro">
+
+                        <div class="pastpreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="pastprepproinfo">
+                            <div class="pastprepprovalue" id="pastprepprovalue2">
+                                23
+                            </div>
+
+                            <div class="pastprepprounit" id="pastprepprounit2">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="pastinfo">
+
+            <div class="pastdate">
+                <div class="pastday" id="pastday3">
+                    Wednesday
+                </div>
+                <div class="pasttime" id="pasttime3">
+                    21-6-26
+                </div>
+            </div>
+
+            <div class="pastpara">
+                <div class="pasttemp">
+
+                    <div class="pastcurrtemp">
+                        <div class="pastcurrtempvalue" id="pastcurrtempvalue3">
+                            23
+                        </div>
+
+                        <div class="pastcurrtempunit" id="pastcurrtempunit3">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="pastapptemp">
+
+                        <div class="pastapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="pastapptempinfo">
+
+                            <div class="pastapptempvalue" id="pastapptempvalue3">
+                            66
+                          </div>
+
+                         <div class="pastapptempunit" id="pastapptempunit3">
+                            *c
+                         </div>
+
+
+                        </div>
+                        
+                         
+
+                    </div>
+                    </div>
+
+                    <div class="pastwindspeed">
+
+                        <div class="pastwindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pastwindspeedinfo">
+                            <div class="pastwindspeedvalue" id="pastwindspeedvalue3">
+                                23
+                            </div>
+
+                            <div class="pastwindspeedunit" id="pastwindspeedunit3">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="pastpreppro">
+
+                        <div class="pastpreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="pastprepproinfo">
+                            <div class="pastprepprovalue" id="pastprepprovalue3">
+                                23
+                            </div>
+
+                            <div class="pastprepprounit" id="pastprepprounit3">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="pastinfo">
+            <div class="pastdate">
+                <div class="pastday" id="pastday4">
+                    Thrusday
+                </div>
+                <div class="pasttime" id="pasttime4">
+                    20-6-26
+                </div>
+            </div>
+
+            <div class="pastpara">
+                <div class="pasttemp">
+
+                    <div class="pastcurrtemp">
+                        <div class="pastcurrtempvalue" id="pastcurrtempvalue4">
+                            23
+                        </div>
+
+                        <div class="pastcurrtempunit" id="pastcurrtempunit4">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="pastapptemp">
+
+                        <div class="pastapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="pastapptempinfo">
+
+                            <div class="pastapptempvalue" id="pastapptempvalue4">
+                            66
+                          </div>
+
+                         <div      class="pastapptempunit" id="pastapptempunit4">
+                            *c
+                         </div>
+
+
+                        </div>
+                        
+                         
+
+                    </div>
+                    </div>
+
+                    <div class="pastwindspeed">
+
+                        <div class="pastwindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pastwindspeedinfo">
+                            <div class="pastwindspeedvalue" id="pastwindspeedvalue4">
+                                23
+                            </div>
+
+                            <div class="pastwindspeedunit" id="pastwindspeedunit4">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="pastpreppro">
+
+                        <div class="pastpreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="pastprepproinfo">
+                            <div class="pastprepprovalue" id="pastprepprovalue4">
+                                23
+                            </div>
+
+                            <div class="pastprepprounit" id="pastprepprounit4">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+        </div>
+        <div class="pastinfo">
+            <div class="pastdate">
+                <div class="pastday" id="pastday5">
+                    Friday
+                </div>
+                <div class="pasttime" id="pasttime5">
+                    19-6-26
+                </div>
+            </div>
+
+            <div class="pastpara">
+                <div class="pasttemp">
+
+                    <div class="pastcurrtemp">
+                        <div class="pastcurrtempvalue" id="pastcurrtempvalue5">
+                            23
+                        </div>
+
+                        <div class="pastcurrtempunit" id="pastcurrtempunit5">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="pastapptemp">
+
+                        <div class="pastapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="pastapptempinfo">
+
+                            <div class="pastapptempvalue" id="pastapptempvalue5">
+                            66
+                          </div>
+
+                         <div      class="pastapptempunit" id="pastapptempunit5">
+                            *c
+                         </div>
+
+
+                        </div>
+                        
+                         
+
+                    </div>
+                    </div>
+
+                    <div class="pastwindspeed">
+
+                        <div class="pastwindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pastwindspeedinfo">
+                            <div class="pastwindspeedvalue" id="pastwindspeedvalue5">
+                                23
+                            </div>
+
+                            <div class="pastwindspeedunit" id="pastwindspeedunit5">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="pastpreppro">
+
+                        <div class="pastpreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="pastprepproinfo">
+                            <div class="pastprepprovalue" id="pastprepprovalue5">
+                                23
+                            </div>
+
+                            <div class="pastprepprounit" id="pastprepprounit5">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="pastinfo">
+            <div class="pastdate">
+                <div class="pastday" id="pastday6">
+                    Satday
+                </div>
+                <div class="pasttime" id="pasttime6">
+                    18-6-26
+                </div>
+            </div>
+
+            <div class="pastpara">
+                <div class="pasttemp">
+
+                    <div class="pastcurrtemp">
+                        <div class="pastcurrtempvalue" id="pastcurrtempvalue6">
+                            23
+                        </div>
+
+                        <div class="pastcurrtempunit" id="pastcurrtempunit6">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="pastapptemp">
+
+                        <div class="pastapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="pastapptempinfo">
+
+                            <div class="pastapptempvalue" id="pastapptempvalue6">
+                            66
+                          </div>
+
+                         <div      class="pastapptempunit" id="pastapptempunit6">
+                            *c
+                         </div>
+
+
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    </div>
+
+                    <div class="pastwindspeed">
+
+                        <div class="pastwindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pastwindspeedinfo">
+                            <div class="pastwindspeedvalue" id="pastwindspeedvalue6">
+                                23
+                            </div>
+
+                            <div class="pastwindspeedunit" id="pastwindspeedunit6">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="pastpreppro">
+
+                        <div class="pastpreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="pastprepproinfo">
+                            <div class="pastprepprovalue" id="pastprepprovalue6">
+                                23
+                            </div>
+
+                            <div class="pastprepprounit" id="pastprepprounit6">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+            </div>
+        </div>
+
+    </div>
+
+
+   </div>
+       </div>
+
+              
+      <div class="futurecontainer">
+
+           
+         <div class="future">
+
+          <div class="futurehead">
+          <p>Stay Updated with</p>
+         <h2>NEXT 6 DAYS FORCAST</h2>
+         </div>
+
+    <div class="futureinfocontainer">
+
+        <div class="futureinfo">
+
+            <div class="futuredate">
+                <div class="futureday" id="futureday1">
+                    Monday
+                </div>
+                <div class="futuretime" id="futuretime1">
+                    23-6-26
+                </div>
+            </div>
+
+            <div class="futurepara">
+                <div class="futuretemp">
+
+                    <div class="futurecurrtemp">
+                        <div class="futurecurrtempvalue" id="futurecurrtempvalue1">
+                            23
+                        </div>
+
+                        <div class="futurecurrtempunit" id="futurecurrtempunit1">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="futureapptemp">
+
+                        <div class="futureapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="futureapptempinfo">
+
+                            <div class="futureapptempvalue" id="futureapptempvalue1">
+                            66
+                          </div>
+
+                         <div      class="futureapptempunit" id="futureapptempunit1">
+                            *c
+                         </div>
+
+
+                        </div>
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    <div class="futurewindspeed">
+
+                        <div class="futurewindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pfuturewindspeedinfo">
+                            <div class="futurewindspeedvalue" id="futurewindspeedvalue1">
+                                23
+                            </div>
+
+                            <div class="futurewindspeedunit" id="futurewindspeedunit1">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="futurepreppro">
+
+                        <div class="futurepreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="futureprepproinfo">
+                            <div class="futureprepprovalue" id="futureprepprovalue1">
+                                23
+                            </div>
+
+                            <div class="futureprepprounit" id="futureprepprounit1">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="futureinfo">
+
+            <div class="futuredate">
+                <div class="futureday" id="futureday2">
+                    Monday
+                </div>
+                <div class="futuretime" id="futuretime2">
+                    23-6-26
+                </div>
+            </div>
+
+            <div class="futurepara">
+                <div class="futuretemp">
+
+                    <div class="futurecurrtemp">
+                        <div class="futurecurrtempvalue" id="futurecurrtempvalue2">
+                            23
+                        </div>
+
+                        <div class="futurecurrtempunit" id="futurecurrtempunit2">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="futureapptemp">
+
+                        <div class="futureapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="futureapptempinfo">
+
+                            <div class="futureapptempvalue" id="futureapptempvalue2">
+                            66
+                          </div>
+
+                         <div      class="futureapptempunit" id="futureapptempunit2">
+                            *c
+                         </div>
+
+
+                        </div>
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    <div class="futurewindspeed">
+
+                        <div class="futurewindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pfuturewindspeedinfo">
+                            <div class="futurewindspeedvalue" id="futurewindspeedvalue2">
+                                23
+                            </div>
+
+                            <div class="futurewindspeedunit" id="futurewindspeedunit2">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="futurepreppro">
+
+                        <div class="futurepreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="futureprepproinfo">
+                            <div class="futureprepprovalue" id="futureprepprovalue2">
+                                23
+                            </div>
+
+                            <div class="futureprepprounit" id="futureprepprounit2">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="futureinfo">
+
+            <div class="futuredate">
+                <div class="futureday" id="futureday3">
+                    Monday
+                </div>
+                <div class="futuretime" id="futuretime3">
+                    23-6-26
+                </div>
+            </div>
+
+            <div class="futurepara">
+                <div class="futuretemp">
+
+                    <div class="futurecurrtemp">
+                        <div class="futurecurrtempvalue" id="futurecurrtempvalue3">
+                            23
+                        </div>
+
+                        <div class="futurecurrtempunit" id="futurecurrtempunit3">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="futureapptemp">
+
+                        <div class="futureapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="futureapptempinfo">
+
+                            <div class="futureapptempvalue" id="futureapptempvalue3">
+                            66
+                          </div>
+
+                         <div      class="futureapptempunit" id="futureapptempunit3">
+                            *c
+                         </div>
+
+
+                        </div>
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    <div class="futurewindspeed">
+
+                        <div class="futurewindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pfuturewindspeedinfo">
+                            <div class="futurewindspeedvalue" id="futurewindspeedvalue3">
+                                23
+                            </div>
+
+                            <div class="futurewindspeedunit" id="futurewindspeedunit3">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="futurepreppro">
+
+                        <div class="futurepreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="futureprepproinfo">
+                            <div class="futureprepprovalue" id="futureprepprovalue3">
+                                23
+                            </div>
+
+                            <div class="futureprepprounit" id="futureprepprounit3">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="futureinfo">
+
+            <div class="futuredate">
+                <div class="futureday" id="futureday4">
+                    Monday
+                </div>
+                <div class="futuretime" id="futuretime4">
+                    23-6-26
+                </div>
+            </div>
+
+            <div class="futurepara">
+                <div class="futuretemp">
+
+                    <div class="futurecurrtemp">
+                        <div class="futurecurrtempvalue" id="futurecurrtempvalue4">
+                            23
+                        </div>
+
+                        <div class="futurecurrtempunit" id="futurecurrtempunit4">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="futureapptemp">
+
+                        <div class="futureapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="futureapptempinfo">
+
+                            <div class="futureapptempvalue" id="futureapptempvalue4">
+                            66
+                          </div>
+
+                         <div      class="futureapptempunit" id="futureapptempunit4">
+                            *c
+                         </div>
+
+
+                        </div>
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    <div class="futurewindspeed">
+
+                        <div class="futurewindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pfuturewindspeedinfo">
+                            <div class="futurewindspeedvalue" id="futurewindspeedvalue4">
+                                23
+                            </div>
+
+                            <div class="futurewindspeedunit" id="futurewindspeedunit4">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="futurepreppro">
+
+                        <div class="futurepreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="futureprepproinfo">
+                            <div class="futureprepprovalue" id="futureprepprovalue4">
+                                23
+                            </div>
+
+                            <div class="futureprepprounit" id="futureprepprounit4">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="futureinfo">
+
+            <div class="futuredate">
+                <div class="futureday" id="futureday5">
+                    Monday
+                </div>
+                <div class="futuretime" id="futuretime5">
+                    23-6-26
+                </div>
+            </div>
+
+            <div class="futurepara">
+                <div class="futuretemp">
+
+                    <div class="futurecurrtemp">
+                        <div class="futurecurrtempvalue" id="futurecurrtempvalue5">
+                            23
+                        </div>
+
+                        <div class="futurecurrtempunit" id="futurecurrtempunit5">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="futureapptemp">
+
+                        <div class="futureapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="futureapptempinfo">
+
+                            <div class="futureapptempvalue" id="futureapptempvalue5">
+                            66
+                          </div>
+
+                         <div      class="futureapptempunit" id="futureapptempunit5">
+                            *c
+                         </div>
+
+
+                        </div>
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    <div class="futurewindspeed">
+
+                        <div class="futurewindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pfuturewindspeedinfo">
+                            <div class="futurewindspeedvalue" id="futurewindspeedvalue5">
+                                23
+                            </div>
+
+                            <div class="futurewindspeedunit" id="futurewindspeedunit5">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="futurepreppro">
+
+                        <div class="futurepreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="futureprepproinfo">
+                            <div class="futureprepprovalue" id="futureprepprovalue5">
+                                23
+                            </div>
+
+                            <div class="futureprepprounit" id="futureprepprounit5">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="futureinfo">
+
+            <div class="futuredate">
+                <div class="futureday" id="futureday6">
+                    Monday
+                </div>
+                <div class="futuretime" id="futuretime6">
+                    23-6-26
+                </div>
+            </div>
+
+            <div class="futurepara">
+                <div class="futuretemp">
+
+                    <div class="futurecurrtemp">
+                        <div class="futurecurrtempvalue" id="futurecurrtempvalue6">
+                            23
+                        </div>
+
+                        <div class="futurecurrtempunit" id="futurecurrtempunit6">
+                            *c
+                        </div>
+                    </div>
+
+                    <div class="futureapptemp">
+
+                        <div class="futureapptemppara">
+                            feels like
+                        </div>
+
+                        <div class="futureapptempinfo">
+
+                            <div class="futureapptempvalue" id="futureapptempvalue6">
+                            66
+                          </div>
+
+                         <div      class="futureapptempunit" id="futureapptempunit6">
+                            *c
+                         </div>
+
+
+                        </div>
+                        </div>
+                        
+                         
+
+                    </div>
+
+                    <div class="futurewindspeed">
+
+                        <div class="futurewindspeedpara">
+                            Wind Speed
+                        </div>
+
+                        <div class="pfuturewindspeedinfo">
+                            <div class="futurewindspeedvalue" id="futurewindspeedvalue6">
+                                23
+                            </div>
+
+                            <div class="futurewindspeedunit" id="futurewindspeedunit6">
+                                km/hr
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="futurepreppro">
+
+                        <div class="futurepreppropara">
+                            Precipitation Probability
+                        </div>
+
+                        <div class="futureprepproinfo">
+                            <div class="futureprepprovalue" id="futureprepprovalue6">
+                                23
+                            </div>
+
+                            <div class="futureprepprounit" id="futureprepprounit6">
+                                %
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+    </div>
+
+   </div>
+       </div>
+
+
+       <div class="contact" id="contact">
+
+        <div class="contacthaed">
+
+            <h3>Register Your Request</h3>
+        </div>
+
+         <div class="contactform">
+
+                    <form action="">
+
+                        <div class="name">
+
+                            <label for="name">YOUR NAME:*</label>
+                         <br>
+                         <input id="name" type="text" placeholder="Enter your name" required>
+
+                        </div>
+
+                        <div class="mail">
+
+                            <label for="mail">ENTER EMAIL:*</label>
+                         <br>
+                         <input id="mail" type="email" placeholder="Enter your email address" required>
+
+                        </div>
+
+                        <div class="phone">
+
+                            <label for="phone">ENTER PHONE NO.*</label>
+                         <br>
+                         <input id="phone" type="tel" placeholder="Enter your phone number" required>
+
+                        </div>
+
+                        <div class="message">
+
+                            <label for="msg">ENTER YOUR MESSAGE</label>
+                          <br>
+                         <textarea name="msg" id="msg" placeholder="Enter your message here"></textarea>
+
+
+                        </div>
+
+                    <button id="contactbutton">SEND</button>
+
+                    </form>
+
+
+                </div>
+            </div>
+
+        <footer>
+
+                 <div class="copyright">
+                <p>&copy;All Rights Reserved</p>
+            </div>
+         </footer>
+
+
+ </div>
+
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
